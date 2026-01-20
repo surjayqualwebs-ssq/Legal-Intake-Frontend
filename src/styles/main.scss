@@ -1,0 +1,29 @@
+@use "variables" as *;
+@use "mixins";
+
+// Tailwind layers
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// Global overrides
+body {
+  font-family: "Inter", sans-serif;
+  background-color: $secondary;
+  color: $text-dark;
+}
+
+// Example custom component layer
+.btn-primary {
+  @include mixins.flex-center;
+  background-color: $primary;
+  color: $text-light;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-weight: $font-bold;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: darken($primary, 10%);
+  }
+}

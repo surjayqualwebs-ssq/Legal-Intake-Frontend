@@ -1,0 +1,61 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins";
+
+.dashboard-container {
+  padding: 2rem;
+
+  .page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: $primary;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .summary-card {
+    @include mixins.card;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 8px;
+  }
+
+  .case-table {
+    margin-top: 2rem;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      th {
+        background-color: $primary;
+        color: white;
+        padding: 0.75rem;
+        text-align: left;
+      }
+
+      td {
+        padding: 0.75rem;
+        border-bottom: 1px solid #e5e7eb;
+      }
+    }
+
+    .btn-view {
+      @include mixins.flex-center;
+      background-color: $accent;
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 4px;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: darken($accent, 10%);
+      }
+    }
+  }
+}

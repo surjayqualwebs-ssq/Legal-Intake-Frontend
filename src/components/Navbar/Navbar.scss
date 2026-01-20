@@ -1,0 +1,55 @@
+@use "../../styles/variables" as vars;
+@use "../../styles/mixins";
+
+.navbar {
+  @include mixins.flex-center;
+  justify-content: space-between;
+  background-color: vars.$primary;
+  color: vars.$text-light;
+  padding: 0.75rem 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+  .navbar__logo {
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+
+    .navbar__brand {
+      color: vars.$text-light;
+    }
+  }
+
+  .navbar__links {
+    display: flex;
+    gap: 1.5rem;
+
+    .navlink {
+      color: vars.$text-light;
+      font-weight: 500;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: vars.$accent;
+      }
+
+      &.active {
+        color: vars.$accent;
+        font-weight: 700;
+        border-bottom: 2px solid vars.$accent;
+      }
+    }
+  }
+
+  // Mobile view
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .navbar__links {
+      flex-direction: column;
+      width: 100%;
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+  }
+}

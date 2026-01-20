@@ -1,0 +1,107 @@
+@use "../../styles/variables" as vars;
+@use "../../styles/mixins";
+
+.new-case {
+  padding: 2rem;
+
+  .page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: vars.$primary;
+    margin-bottom: 1rem;
+  }
+
+  .breadcrumbs {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    color: vars.$text-dark;
+  }
+
+  .intake-form {
+    @include mixins.card;
+    padding: 2rem;
+    background-color: vars.$secondary;
+
+    h2 {
+      margin-top: 1.5rem;
+      font-weight: 600;
+      color: vars.$primary;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin: 1rem 0;
+
+      label {
+        font-weight: 500;
+        margin-bottom: 0.4rem;
+      }
+
+      input,
+      select,
+      textarea {
+        padding: 0.5rem 0.75rem;
+        border-radius: 5px;
+        border: 1px solid vars.$border-color;
+        font-size: 1rem;
+        outline: none;
+        transition: border 0.3s ease;
+
+        &:focus {
+          border-color: vars.$accent;
+        }
+      }
+
+      .error {
+        color: #ef4444;
+        font-size: 0.875rem;
+        margin-top: 0.25rem;
+      }
+    }
+
+    .actions {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+
+      .btn-submit {
+        background-color: vars.$primary;
+        color: vars.$text-light;
+        padding: 0.6rem 1.2rem;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: darken(vars.$primary, 10%);
+        }
+
+        &:disabled {
+          background-color: lighten(vars.$primary, 20%);
+          cursor: not-allowed;
+        }
+      }
+
+      .btn-cancel {
+        background-color: vars.$border-color;
+        color: vars.$text-dark;
+        border-radius: 6px;
+        padding: 0.6rem 1.2rem;
+        border: none;
+        cursor: pointer;
+
+        &:hover {
+          background-color: darken(vars.$border-color, 10%);
+        }
+      }
+    }
+
+    .success-message {
+      margin-top: 1.5rem;
+      color: vars.$primary;
+      font-weight: 600;
+    }
+  }
+}

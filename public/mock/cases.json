@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1023,
+    "clientName": "John Doe",
+    "caseType": "Civil",
+    "priority": "High",
+    "status": "Pending"
+  },
+  {
+    "id": 1024,
+    "clientName": "Jane Smith",
+    "caseType": "Corporate",
+    "priority": "Medium",
+    "status": "Review"
+  },
+  {
+    "id": 1025,
+    "clientName": "Mark Lee",
+    "caseType": "Criminal",
+    "priority": "High",
+    "status": "Approved"
+  },
+  {
+    "id": 1026,
+    "clientName": "Sarah Brown",
+    "caseType": "Civil",
+    "priority": "Low",
+    "status": "Rejected"
+  }
+]

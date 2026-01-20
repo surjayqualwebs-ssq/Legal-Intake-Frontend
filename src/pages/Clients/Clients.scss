@@ -1,0 +1,41 @@
+.clients-page {
+  padding: 2rem;
+
+  .page-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #0f172a;
+  }
+
+  .clients-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th {
+      background-color: #0369a1;
+      color: #fff;
+      padding: 0.8rem;
+      text-align: left;
+    }
+
+    td {
+      padding: 0.8rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .btn-reject {
+      background-color: #dc2626;
+      color: white;
+      border: none;
+      padding: 0.4rem 0.9rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+
+      &:hover {
+        background-color: #b91c1c;
+      }
+    }
+  }
+}
